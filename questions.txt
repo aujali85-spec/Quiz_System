@@ -1,0 +1,141 @@
+# Physics
+Q: Which of the following is a vector quantity?
+A: Speed
+B: Work
+C: Displacement
+D: Distance
+Answer: C
+
+Q: A car accelerates from rest at a constant rate of 2m/s2. What is its speed after 5 seconds?
+A: 5 m/s
+B: 10 m/s
+C: 15 m/s
+D: 20 m/s
+Answer: B
+
+Q: The unit of power in SI is:
+A: Joule
+B: Watt
+C: Newton
+D: Pascal
+Answer: B
+
+Q: Which of the following laws explains why we need to wear seatbelts?
+A: Newton’s First Law
+B: Newton’s Second Law
+C: Newton’s Third Law
+D: Law of Gravitation
+Answer: A
+
+Q: The dimension of force is:
+A: [MLT−2]
+B: ML2T−2
+C: M−1L2T−2
+D: ML−1T2
+Answer: A
+
+Q: Gravitational force is:
+A: Always attractive
+B: Always repulsive
+C: Either attractive or repulsive
+D: Zero in space
+Answer: A
+
+Q: Acceleration due to gravity on Earth is approximately:
+A: 8.9 m/s2
+B: 9.8 m/s2
+C: 10.2 m/s2
+D: 11.0 m/s2
+Answer: B
+
+Q: Which of the following is not a unit of pressure?
+A: Pascal
+B: Atmosphere
+C: Newton
+D: mmHg
+Answer: C
+
+Q: The area under a velocity-time graph represents:
+A: Speed
+B: Displacement
+C: Acceleration
+D: Force
+Answer: B
+
+Q: What is the escape velocity from Earth approximately?
+A: 5.6 km/s
+B: 7.9 km/s
+C: 11.2 km/s
+D: 15.3 km/s
+Answer: C
+
+# Math
+Q: The domain of the function f(x) = sqrt(x − 3) is:
+A: x ∈ R
+B: x ≥ 3
+C: x > 3
+D: x ≤ 3
+Answer: B
+
+Q: If sinA = 3/5 and A is acute, then cosA =:
+A: 4/5
+B: 5/3
+C: 4/3
+D: 3/4
+Answer: A
+
+Q: The value of log10(1000) is:
+A: 2
+B: 3
+C: 10
+D: 100
+Answer: B
+
+Q: If A = {1, 2, 3} and B = {3, 4, 5}, then A ∩ B is:
+A: {1, 2, 3, 4, 5}
+B: {3}
+C: {1, 2}
+D: ∅
+Answer: B
+
+Q: The solution to the inequality 2x − 5 < 3 is:
+A: x < 4
+B: x > 4
+C: x < −1
+D: x > −1
+Answer: A
+
+Q: If the arithmetic mean of 3 and x is 7, then x =
+A: 11
+B: 10
+C: 9
+D: 8
+Answer: A
+
+Q: The slope of the line 2x + 3y = 6 is:
+A: −2/3
+B: −3/2
+C: 3/2
+D: 2/3
+Answer: A
+
+Q: The sum of first n natural numbers is:
+A: n(n+1)/2
+B: n^2
+C: (n−1)(n+1)
+D: n(n−1)/2
+Answer: A
+
+Q: If tanA = √3, then A =
+A: 30°
+B: 45°
+C: 60°
+D: 90°
+Answer: C
+
+Q: The function f(x) = x^2 is:
+A: Linear
+B: Constant
+C: Quadratic
+D: Cubic
+Answer: C
